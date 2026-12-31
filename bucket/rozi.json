@@ -1,15 +1,15 @@
 {
-    "version": "0.5.2",
+    "version": "0.6.1",
     "description": "A tiling terminal multiplexer",
     "homepage": "https://rozi.tui-lipan.dev/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tui-lipan/rozi/releases/download/v0.5.2/rozi-0.5.2-x86_64-pc-windows-msvc.zip",
-            "hash": "b6dac405f2f195c11740860cc34e6b6e9e39c8eab5d740638bab5f0daf8133d2"
+            "url": "https://github.com/tui-lipan/rozi/releases/download/v0.6.1/rozi-0.6.1-x86_64-pc-windows-msvc.zip",
+            "hash": "2e4a12c72e3efb69175d0e058e343bf0a96152022284ad2bd0e2f6a043824c00"
         }
     },
-    "extract_dir": "rozi-0.5.2-x86_64-pc-windows-msvc",
+    "extract_dir": "rozi-0.6.1-x86_64-pc-windows-msvc",
     "bin": "rozi.exe",
     "checkver": {
         "github": "https://github.com/tui-lipan/rozi"
