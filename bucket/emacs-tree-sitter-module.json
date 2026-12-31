@@ -2,11 +2,11 @@
     "homepage": "https://github.com/iquiw/emacs-tree-sitter-module",
     "description": "tree-sitter module libraries for Emacs",
     "license": "MIT",
-    "version": "20261229",
+    "version": "20261231",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iquiw/emacs-tree-sitter-module/releases/download/20261229/emacs-tree-sitter-module-20261229.zip",
-            "hash": "59d2b01aad9f8e79b501932a19ee24614b69f4b77706bfc303cf3b0a551da040"
+            "url": "https://github.com/iquiw/emacs-tree-sitter-module/releases/download/20261231/emacs-tree-sitter-module-20261231.zip",
+            "hash": "43be9e30b3244400fb00227d3d4d7c96b7fd217c749ed643dba1925de7f90675"
         }
     },
     "checkver": {
